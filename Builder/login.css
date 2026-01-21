@@ -1,0 +1,29 @@
+body {
+  background: #f7f7f7;
+}
+
+.login-container {
+  height: 100vh;
+}
+
+.login-box {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  width: 80%;
+  margin: auto;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #1f2dbb;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #1623a3;
+}

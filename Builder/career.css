@@ -1,0 +1,164 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 70, 160, 0.85),
+            rgba(0, 120, 220, 0.85)),
+        url("vv.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-small {
+    color: #ffd700;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.job-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+}
+
+.job-icon {
+    font-size: 40px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.job-title {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.job-location {
+    color: #6c757d;
+    margin-bottom: 20px;
+}
+
+.apply-btn {
+    background: #1e4fd8;
+    color: #fff;
+    border-radius: 8px;
+    padding: 8px 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.apply-btn:hover {
+    background: #163db2;
+    color: #fff;
+}
+
+/* Content Section */
+.content-section {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+.content-title {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.content-title span {
+    color: #0d6efd;
+}
+
+.content-text {
+    max-width: 700px;
+    margin: 20px auto;
+    color: #6c757d;
+    font-size: 16px;
+}
+
+.hr-name {
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hr-role {
+    color: #6c757d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .content-title {
+        font-size: 28px;
+    }
+}
+
+.dream-section {
+    background-color: #ffffff;
+}
+
+.dream-section img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.dream-section h2 {
+    font-size: 32px;
+}
+
+.dream-section p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.footer-section {
+    background-color: #0b4b6b;
+    padding: 50px 0 30px;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.footer-line {
+    border-top: 1px solid #ffffff;
+    margin-top: 30px;
+}
